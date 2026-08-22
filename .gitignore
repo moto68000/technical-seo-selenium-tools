@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+
+# Drivers & Binaries
+chromedriver
+chromedriver-linux64/
+chromedriver-linux64.zip
+*.exe
+*.log
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+*.swp
